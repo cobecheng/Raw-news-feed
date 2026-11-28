@@ -1,8 +1,21 @@
 {
-  "generated_at": "2026-11-28T19:05:52.688349+00:00",
+  "generated_at": "2026-11-28T19:41:36.625408+00:00",
   "window_hours": 72,
   "count": 1000,
   "news": [
+    {
+      "id": 187885,
+      "source_chat_id": -1001263412188,
+      "source_title": "Market News Feed",
+      "telegram_message_id": 1086697,
+      "message_text": "YEMEN'S HOUTHIS REPORT ATTACK ON RIYADH AIRPORT ...",
+      "posted_at": "2026-11-28T19:41:34+00:00",
+      "captured_at": "2026-11-28T19:41:35.550735+00:00",
+      "has_media": 0,
+      "forwarded_to_telegram": 1,
+      "destination_chat_id": -1003951421812,
+      "destination_topic_id": 127
+    },
     {
       "id": 187883,
       "source_chat_id": -1001263412188,
@@ -12985,19 +12998,6 @@
       "message_text": "BOJ\u2019S TAMURA HIGHLIGHTS ROLE OF MONETARY POLICY IN EASING INFLATION AND SUPPORTING CONSUMPTION ...",
       "posted_at": "2026-11-26T05:26:08+00:00",
       "captured_at": "2026-11-26T05:26:08.709183+00:00",
-      "has_media": 0,
-      "forwarded_to_telegram": 1,
-      "destination_chat_id": -1003951421812,
-      "destination_topic_id": 127
-    },
-    {
-      "id": 185887,
-      "source_chat_id": -1001263412188,
-      "source_title": "Market News Feed",
-      "telegram_message_id": 1085693,
-      "message_text": "BOJ\u2019S TAMURA ATTRIBUTES THIRD-QUARTER CONSUMPTION WEAKNESS TO HIGHER LIVING EXPENSES AND UNFAVOURABLE WEATHER ...",
-      "posted_at": "2026-11-26T05:26:08+00:00",
-      "captured_at": "2026-11-26T05:26:11.698872+00:00",
       "has_media": 0,
       "forwarded_to_telegram": 1,
       "destination_chat_id": -1003951421812,
