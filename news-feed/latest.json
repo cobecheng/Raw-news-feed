@@ -1,8 +1,21 @@
 {
-  "generated_at": "2026-11-29T00:33:16.041373+00:00",
+  "generated_at": "2026-11-29T02:03:35.910872+00:00",
   "window_hours": 72,
   "count": 1000,
   "news": [
+    {
+      "id": 187947,
+      "source_chat_id": -1001263412188,
+      "source_title": "Market News Feed",
+      "telegram_message_id": 1086729,
+      "message_text": "SAUDI-LED COALITION SAYS IT SUCCESSFULLY INTERCEPTED A BALLISTIC MISSILE LAUNCHED BY YEMEN\u2019S IRAN-BACKED HOUTHI REBELS TOWARD RIYADH. ...",
+      "posted_at": "2026-11-29T02:03:33+00:00",
+      "captured_at": "2026-11-29T02:03:34.774441+00:00",
+      "has_media": 0,
+      "forwarded_to_telegram": 1,
+      "destination_chat_id": -1003951421812,
+      "destination_topic_id": 127
+    },
     {
       "id": 187945,
       "source_chat_id": -1001263412188,
@@ -12985,19 +12998,6 @@
       "message_text": "SWEDEN HOUSEHOLD LENDING (Y/Y) OCT: 3.5% (PREV 3.4%) ...",
       "posted_at": "2026-11-26T07:01:54+00:00",
       "captured_at": "2026-11-26T07:01:55.798063+00:00",
-      "has_media": 0,
-      "forwarded_to_telegram": 1,
-      "destination_chat_id": -1003951421812,
-      "destination_topic_id": 127
-    },
-    {
-      "id": 185945,
-      "source_chat_id": -1001263412188,
-      "source_title": "Market News Feed",
-      "telegram_message_id": 1085722,
-      "message_text": "GERMANY GFK CONSUMER CONFIDENCE DEC: -30.2 (EST -30.0; PREV -30.8; PREV R -30.9) ...",
-      "posted_at": "2026-11-26T07:01:53+00:00",
-      "captured_at": "2026-11-26T07:01:54.420784+00:00",
       "has_media": 0,
       "forwarded_to_telegram": 1,
       "destination_chat_id": -1003951421812,
