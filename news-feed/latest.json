@@ -1,8 +1,34 @@
 {
-  "generated_at": "2026-12-05T21:30:15.284815+00:00",
+  "generated_at": "2026-12-05T23:00:06.357480+00:00",
   "window_hours": 72,
   "count": 1000,
   "news": [
+    {
+      "id": 197085,
+      "source_chat_id": -1001263412188,
+      "source_title": "Market News Feed",
+      "telegram_message_id": 1091312,
+      "message_text": "Follow us on X for even faster headlines!\n\nhttps://x.com/MarketNews_Feed",
+      "posted_at": "2026-12-05T23:00:02+00:00",
+      "captured_at": "2026-12-05T23:00:05.263889+00:00",
+      "has_media": 1,
+      "forwarded_to_telegram": 1,
+      "destination_chat_id": -1003951421812,
+      "destination_topic_id": 127
+    },
+    {
+      "id": 197083,
+      "source_chat_id": -1001263412188,
+      "source_title": "Market News Feed",
+      "telegram_message_id": 1091311,
+      "message_text": "JUST IN: OVER $9,000,000,000 LIQUIDATED FROM THE CRYPTO MARKET THIS WEEK.\n\nLONGS: $6.9 BILLION \nSHORTS: $2.2 BILLION  ...",
+      "posted_at": "2026-12-05T21:35:27+00:00",
+      "captured_at": "2026-12-05T21:35:29.583937+00:00",
+      "has_media": 0,
+      "forwarded_to_telegram": 1,
+      "destination_chat_id": -1003951421812,
+      "destination_topic_id": 127
+    },
     {
       "id": 197081,
       "source_chat_id": -1001263412188,
@@ -12972,32 +12998,6 @@
       "message_text": "ANTHROPIC PARTNER TERAWULF LOOKS TO SECURE $5 BILLION IN DEBT FUNDING FOR KENTUCKY DATA CENTRE \u2013 FT ...",
       "posted_at": "2026-12-04T04:04:20+00:00",
       "captured_at": "2026-12-04T04:04:22.188951+00:00",
-      "has_media": 0,
-      "forwarded_to_telegram": 1,
-      "destination_chat_id": -1003951421812,
-      "destination_topic_id": 127
-    },
-    {
-      "id": 195085,
-      "source_chat_id": -1001263412188,
-      "source_title": "Market News Feed",
-      "telegram_message_id": 1090308,
-      "message_text": "ANTHROPIC DATA CENTRE PARTNER TERAWULF PLANS $5 BILLION BOND SALE TO DEVELOP KENTUCKY FACILITY - FT ...",
-      "posted_at": "2026-12-04T04:03:35+00:00",
-      "captured_at": "2026-12-04T04:03:37.681129+00:00",
-      "has_media": 0,
-      "forwarded_to_telegram": 1,
-      "destination_chat_id": -1003951421812,
-      "destination_topic_id": 127
-    },
-    {
-      "id": 195083,
-      "source_chat_id": -1001263412188,
-      "source_title": "Market News Feed",
-      "telegram_message_id": 1090307,
-      "message_text": "CANADIAN DOLLAR REMAINS CAUTIOUS AGAINST THE GREENBACK AHEAD OF DUAL JOBS REPORTS - FX ...",
-      "posted_at": "2026-12-04T04:02:51+00:00",
-      "captured_at": "2026-12-04T04:02:54.558891+00:00",
       "has_media": 0,
       "forwarded_to_telegram": 1,
       "destination_chat_id": -1003951421812,
