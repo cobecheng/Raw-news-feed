@@ -1,8 +1,21 @@
 {
-  "generated_at": "2026-12-05T06:00:05.374689+00:00",
+  "generated_at": "2026-12-05T06:40:33.978107+00:00",
   "window_hours": 72,
   "count": 1000,
   "news": [
+    {
+      "id": 196595,
+      "source_chat_id": -1001263412188,
+      "source_title": "Market News Feed",
+      "telegram_message_id": 1091065,
+      "message_text": "IRAN'S MEHR NEWS AGENCY: US F-16 FIGHTER JET SHOT DOWN BY IRANIAN AIR DEFENSES OVER STRAIT OF HORMUZ ...",
+      "posted_at": "2026-12-05T06:40:30+00:00",
+      "captured_at": "2026-12-05T06:40:32.883110+00:00",
+      "has_media": 0,
+      "forwarded_to_telegram": 1,
+      "destination_chat_id": -1003951421812,
+      "destination_topic_id": 127
+    },
     {
       "id": 196593,
       "source_chat_id": -1001263412188,
@@ -12985,19 +12998,6 @@
       "message_text": "SEN. ALSOBROOKS QUESTIONS NVIDIA'S HUANG ON REPORTING SALES TO SINGAPORE. $NVDA ...",
       "posted_at": "2026-12-03T17:38:51+00:00",
       "captured_at": "2026-12-03T17:38:52.165281+00:00",
-      "has_media": 0,
-      "forwarded_to_telegram": 1,
-      "destination_chat_id": -1003951421812,
-      "destination_topic_id": 127
-    },
-    {
-      "id": 194595,
-      "source_chat_id": -1001263412188,
-      "source_title": "Market News Feed",
-      "telegram_message_id": 1090062,
-      "message_text": "NVIDIA'S HUANG: I'M AWARE THAT THERE'S SEC DISCUSSIONS BUT DON'T KNOW THE DETAILS. $NVDA ...",
-      "posted_at": "2026-12-03T17:36:51+00:00",
-      "captured_at": "2026-12-03T17:36:51.630782+00:00",
       "has_media": 0,
       "forwarded_to_telegram": 1,
       "destination_chat_id": -1003951421812,
