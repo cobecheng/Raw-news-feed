@@ -1,8 +1,21 @@
 {
-  "generated_at": "2026-12-05T23:00:06.357480+00:00",
+  "generated_at": "2026-12-06T00:08:48.694485+00:00",
   "window_hours": 72,
   "count": 1000,
   "news": [
+    {
+      "id": 197087,
+      "source_chat_id": -1001263412188,
+      "source_title": "Market News Feed",
+      "telegram_message_id": 1091313,
+      "message_text": "ONS DATA SHOWS 20.8% OF WORKING-AGE BRITONS ARE ECONOMICALLY INACTIVE, MEANING THEY ARE NOT EMPLOYED OR ACTIVELY LOOKING FOR WORK. ...",
+      "posted_at": "2026-12-06T00:08:45+00:00",
+      "captured_at": "2026-12-06T00:08:47.515804+00:00",
+      "has_media": 0,
+      "forwarded_to_telegram": 1,
+      "destination_chat_id": -1003951421812,
+      "destination_topic_id": 127
+    },
     {
       "id": 197085,
       "source_chat_id": -1001263412188,
@@ -12985,19 +12998,6 @@
       "message_text": "SOFTBANK GROUP SHARES DROP AFTER OPENAI REPORT SPARKS AI WORRY - BBG\n\n ...",
       "posted_at": "2026-12-04T04:08:20+00:00",
       "captured_at": "2026-12-04T04:08:21.057046+00:00",
-      "has_media": 0,
-      "forwarded_to_telegram": 1,
-      "destination_chat_id": -1003951421812,
-      "destination_topic_id": 127
-    },
-    {
-      "id": 195087,
-      "source_chat_id": -1001263412188,
-      "source_title": "Market News Feed",
-      "telegram_message_id": 1090309,
-      "message_text": "ANTHROPIC PARTNER TERAWULF LOOKS TO SECURE $5 BILLION IN DEBT FUNDING FOR KENTUCKY DATA CENTRE \u2013 FT ...",
-      "posted_at": "2026-12-04T04:04:20+00:00",
-      "captured_at": "2026-12-04T04:04:22.188951+00:00",
       "has_media": 0,
       "forwarded_to_telegram": 1,
       "destination_chat_id": -1003951421812,
