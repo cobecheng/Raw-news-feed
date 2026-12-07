@@ -1,8 +1,21 @@
 {
-  "generated_at": "2026-12-07T03:14:37.497501+00:00",
+  "generated_at": "2026-12-07T03:49:17.436144+00:00",
   "window_hours": 72,
   "count": 1000,
   "news": [
+    {
+      "id": 197701,
+      "source_chat_id": -1001263412188,
+      "source_title": "Market News Feed",
+      "telegram_message_id": 1091621,
+      "message_text": "CHINA FINANCE MINISTRY: TO REOPEN 110 BILLION YUAN OF FIVE-YEAR BONDS ON DEC 14 ...",
+      "posted_at": "2026-12-07T03:49:15+00:00",
+      "captured_at": "2026-12-07T03:49:16.382940+00:00",
+      "has_media": 0,
+      "forwarded_to_telegram": 1,
+      "destination_chat_id": -1003951421812,
+      "destination_topic_id": 127
+    },
     {
       "id": 197699,
       "source_chat_id": -1001263412188,
@@ -12985,19 +12998,6 @@
       "message_text": "TRUMP ON NVIDIA: I HOPE HUANG IS GOING TO BE OK ...",
       "posted_at": "2026-12-04T13:30:09+00:00",
       "captured_at": "2026-12-04T13:30:11.148387+00:00",
-      "has_media": 0,
-      "forwarded_to_telegram": 1,
-      "destination_chat_id": -1003951421812,
-      "destination_topic_id": 127
-    },
-    {
-      "id": 195703,
-      "source_chat_id": -1001263412188,
-      "source_title": "Market News Feed",
-      "telegram_message_id": 1090618,
-      "message_text": "TRUMP ON NVIDIA: TOLD REPUBLICANS TO DO WHAT YOU WANT TO DO. $NVDA ...",
-      "posted_at": "2026-12-04T13:30:09+00:00",
-      "captured_at": "2026-12-04T13:30:11.786456+00:00",
       "has_media": 0,
       "forwarded_to_telegram": 1,
       "destination_chat_id": -1003951421812,
