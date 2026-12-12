@@ -1,8 +1,21 @@
 {
-  "generated_at": "2026-12-12T07:17:36.245626+00:00",
+  "generated_at": "2026-12-12T07:42:23.017261+00:00",
   "window_hours": 72,
   "count": 1000,
   "news": [
+    {
+      "id": 205503,
+      "source_chat_id": -1001263412188,
+      "source_title": "Market News Feed",
+      "telegram_message_id": 1095532,
+      "message_text": "WEEKEND MARKETS UPDATE:\n#DAX 25317 +0.10%\n#DOW 49108 +0.06%\n#NASDAQ 26355 +0.10%\n#FTSE 10776 +0.11%\n#HANGSENG 22368 +1.88%\n#EURUSD 10785 +0.00%\n#GOLD 3726 -0.13%\n#USOIL 7659 +0.15%\n#IGWEEKENDMARKETS ...",
+      "posted_at": "2026-12-12T07:42:21+00:00",
+      "captured_at": "2026-12-12T07:42:21.896624+00:00",
+      "has_media": 0,
+      "forwarded_to_telegram": 1,
+      "destination_chat_id": -1003951421812,
+      "destination_topic_id": 127
+    },
     {
       "id": 205501,
       "source_chat_id": -1001263412188,
@@ -12985,19 +12998,6 @@
       "message_text": "TRUMP AT FBI ACADEMY: DOING REALLY WELL IN IRAN ...",
       "posted_at": "2026-12-10T15:33:49+00:00",
       "captured_at": "2026-12-10T15:33:52.379099+00:00",
-      "has_media": 0,
-      "forwarded_to_telegram": 1,
-      "destination_chat_id": -1003951421812,
-      "destination_topic_id": 127
-    },
-    {
-      "id": 203503,
-      "source_chat_id": -1001263412188,
-      "source_title": "Market News Feed",
-      "telegram_message_id": 1094529,
-      "message_text": "HASSETT ON ENERGY COSTS: WE'RE ON THE OTHER SIDE, NOW FALLING ...",
-      "posted_at": "2026-12-10T15:33:04+00:00",
-      "captured_at": "2026-12-10T15:33:05.396979+00:00",
       "has_media": 0,
       "forwarded_to_telegram": 1,
       "destination_chat_id": -1003951421812,
