@@ -1,8 +1,21 @@
 {
-  "generated_at": "2026-12-12T20:00:05.866068+00:00",
+  "generated_at": "2026-12-12T20:33:59.908081+00:00",
   "window_hours": 72,
   "count": 1000,
   "news": [
+    {
+      "id": 205791,
+      "source_chat_id": -1001263412188,
+      "source_title": "Market News Feed",
+      "telegram_message_id": 1095677,
+      "message_text": "YEMEN'S HOUTHIS: PUMPING STATION TARGETED ON SAUDI ARABIA'S EAST-WEST PIPELINE ...",
+      "posted_at": "2026-12-12T20:33:56+00:00",
+      "captured_at": "2026-12-12T20:33:58.831749+00:00",
+      "has_media": 0,
+      "forwarded_to_telegram": 1,
+      "destination_chat_id": -1003951421812,
+      "destination_topic_id": 127
+    },
     {
       "id": 205789,
       "source_chat_id": -1001263412188,
@@ -12985,19 +12998,6 @@
       "message_text": "NVIDIA'S CEO HUANG: NVIDIA TO OWN COMPUTERS SENT TO REGIONAL CLOUD CUSTOMERS. $NVDA  ...",
       "posted_at": "2026-12-10T18:47:40+00:00",
       "captured_at": "2026-12-10T18:47:42.367975+00:00",
-      "has_media": 0,
-      "forwarded_to_telegram": 1,
-      "destination_chat_id": -1003951421812,
-      "destination_topic_id": 127
-    },
-    {
-      "id": 203791,
-      "source_chat_id": -1001263412188,
-      "source_title": "Market News Feed",
-      "telegram_message_id": 1094673,
-      "message_text": "\ud83d\udd34 NVIDIA'S CEO HUANG: NVIDIA TO OWN COMPUTERS SENT TO REGIONAL CLOUD CUSTOMERS. $NVDA ...",
-      "posted_at": "2026-12-10T18:47:25+00:00",
-      "captured_at": "2026-12-10T18:47:26.861786+00:00",
       "has_media": 0,
       "forwarded_to_telegram": 1,
       "destination_chat_id": -1003951421812,
