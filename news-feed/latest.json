@@ -1,8 +1,34 @@
 {
-  "generated_at": "2026-12-13T20:00:04.515483+00:00",
+  "generated_at": "2026-12-13T20:51:27.623248+00:00",
   "window_hours": 72,
   "count": 1000,
   "news": [
+    {
+      "id": 206181,
+      "source_chat_id": -1001263412188,
+      "source_title": "Market News Feed",
+      "telegram_message_id": 1095874,
+      "message_text": "ASTRAZENECA NEARS RHYTHM DEAL THAT COULD TOP $10.5B - WSJ\n\n ...",
+      "posted_at": "2026-12-13T20:51:24+00:00",
+      "captured_at": "2026-12-13T20:51:26.548696+00:00",
+      "has_media": 0,
+      "forwarded_to_telegram": 1,
+      "destination_chat_id": -1003951421812,
+      "destination_topic_id": 127
+    },
+    {
+      "id": 206179,
+      "source_chat_id": -1001263412188,
+      "source_title": "Market News Feed",
+      "telegram_message_id": 1095873,
+      "message_text": "JAPAN'S TOP FINANCIAL REGULATOR WILL USE AN \"AI INSPECTOR,\" WHICH IS EXPECTED TO AID IN MONITORING FINANCIAL INSTITUTIONS AND MARKETS, NIKKEI REPORTS. ...",
+      "posted_at": "2026-12-13T20:12:52+00:00",
+      "captured_at": "2026-12-13T20:12:55.039629+00:00",
+      "has_media": 0,
+      "forwarded_to_telegram": 1,
+      "destination_chat_id": -1003951421812,
+      "destination_topic_id": 127
+    },
     {
       "id": 206177,
       "source_chat_id": -1001263412188,
@@ -12972,32 +12998,6 @@
       "message_text": "FIRE BREAKS OUT IN UST-LUGA PORT AREA FOLLOWING DRONE ATTACKS, REGIONAL GOVERNOR SAYS ...",
       "posted_at": "2026-12-11T04:17:43+00:00",
       "captured_at": "2026-12-11T04:17:43.620048+00:00",
-      "has_media": 0,
-      "forwarded_to_telegram": 1,
-      "destination_chat_id": -1003951421812,
-      "destination_topic_id": 127
-    },
-    {
-      "id": 204181,
-      "source_chat_id": -1001263412188,
-      "source_title": "Market News Feed",
-      "telegram_message_id": 1094869,
-      "message_text": "30-YEAR JGB YIELD RETREATS 5 BASIS POINTS TO 3.840% ...",
-      "posted_at": "2026-12-11T04:14:41+00:00",
-      "captured_at": "2026-12-11T04:14:43.455906+00:00",
-      "has_media": 0,
-      "forwarded_to_telegram": 1,
-      "destination_chat_id": -1003951421812,
-      "destination_topic_id": 127
-    },
-    {
-      "id": 204179,
-      "source_chat_id": -1001263412188,
-      "source_title": "Market News Feed",
-      "telegram_message_id": 1094868,
-      "message_text": "20-YEAR JGB YIELD DECLINES 5.5 BPS TO 3.495% ...",
-      "posted_at": "2026-12-11T04:14:27+00:00",
-      "captured_at": "2026-12-11T04:14:28.448558+00:00",
       "has_media": 0,
       "forwarded_to_telegram": 1,
       "destination_chat_id": -1003951421812,
