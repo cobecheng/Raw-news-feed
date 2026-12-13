@@ -1,8 +1,21 @@
 {
-  "generated_at": "2026-12-13T02:09:23.121095+00:00",
+  "generated_at": "2026-12-13T03:17:12.950534+00:00",
   "window_hours": 72,
   "count": 1000,
   "news": [
+    {
+      "id": 205853,
+      "source_chat_id": -1001263412188,
+      "source_title": "Market News Feed",
+      "telegram_message_id": 1095709,
+      "message_text": "CHINESE PRESIDENT XI JINPING LEAVES BEIJING TO ATTEND THE 21ST G20 SUMMIT IN MIAMI AT THE INVITATION OF U.S. PRESIDENT DONALD TRUMP. ...",
+      "posted_at": "2026-12-13T03:17:10+00:00",
+      "captured_at": "2026-12-13T03:17:11.825127+00:00",
+      "has_media": 0,
+      "forwarded_to_telegram": 1,
+      "destination_chat_id": -1003951421812,
+      "destination_topic_id": 127
+    },
     {
       "id": 205851,
       "source_chat_id": -1001263412188,
@@ -12985,19 +12998,6 @@
       "message_text": "NSCALE\u2019S BOARD IS HOLDING TALKS ON URGENTLY RAISING CAPITAL, INCLUDING THE OPTION OF SELLING ITS FLAGSHIP WEST VIRGINIA DATA CENTRE SITE - FT. ...",
       "posted_at": "2026-12-10T19:33:26+00:00",
       "captured_at": "2026-12-10T19:33:27.625043+00:00",
-      "has_media": 0,
-      "forwarded_to_telegram": 1,
-      "destination_chat_id": -1003951421812,
-      "destination_topic_id": 127
-    },
-    {
-      "id": 203851,
-      "source_chat_id": -1001263412188,
-      "source_title": "Market News Feed",
-      "telegram_message_id": 1094703,
-      "message_text": "NSCALE BOARD CONSIDERS SELLING OFF FLAGSHIP WEST VIRGINIA SITE - FT. ...",
-      "posted_at": "2026-12-10T19:32:11+00:00",
-      "captured_at": "2026-12-10T19:32:11.873117+00:00",
       "has_media": 0,
       "forwarded_to_telegram": 1,
       "destination_chat_id": -1003951421812,
