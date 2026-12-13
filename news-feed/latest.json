@@ -1,8 +1,21 @@
 {
-  "generated_at": "2026-12-12T23:00:06.390454+00:00",
+  "generated_at": "2026-12-13T00:35:39.613479+00:00",
   "window_hours": 72,
   "count": 1000,
   "news": [
+    {
+      "id": 205817,
+      "source_chat_id": -1001263412188,
+      "source_title": "Market News Feed",
+      "telegram_message_id": 1095691,
+      "message_text": "JUST IN: \ud83c\uddfa\ud83c\uddf8 PRESIDENT TRUMP ORDERS US GOVERNMENT TO USE AI TO DEFEND AGAINST CYBERATTACKS. ...",
+      "posted_at": "2026-12-13T00:35:37+00:00",
+      "captured_at": "2026-12-13T00:35:37.879392+00:00",
+      "has_media": 0,
+      "forwarded_to_telegram": 1,
+      "destination_chat_id": -1003951421812,
+      "destination_topic_id": 127
+    },
     {
       "id": 205815,
       "source_chat_id": -1001263412188,
@@ -12985,19 +12998,6 @@
       "message_text": "JUST IN: \ud83c\uddfa\ud83c\uddf8 DEMOCRATS INTRODUCE BILL TO RAISE FEDERAL MINIMUM WAGE TO $25 AN HOUR.  ...",
       "posted_at": "2026-12-10T19:10:26+00:00",
       "captured_at": "2026-12-10T19:10:27.839456+00:00",
-      "has_media": 0,
-      "forwarded_to_telegram": 1,
-      "destination_chat_id": -1003951421812,
-      "destination_topic_id": 127
-    },
-    {
-      "id": 203817,
-      "source_chat_id": -1001263412188,
-      "source_title": "Market News Feed",
-      "telegram_message_id": 1094686,
-      "message_text": "EU COMMISSION'S VON DER LEYEN: I WILL NOT SEEK A THIRD TERM AS PRESIDENT. ...",
-      "posted_at": "2026-12-10T19:10:10+00:00",
-      "captured_at": "2026-12-10T19:10:13.017171+00:00",
       "has_media": 0,
       "forwarded_to_telegram": 1,
       "destination_chat_id": -1003951421812,
