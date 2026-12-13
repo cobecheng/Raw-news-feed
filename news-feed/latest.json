@@ -1,8 +1,21 @@
 {
-  "generated_at": "2026-12-13T08:59:01.934449+00:00",
+  "generated_at": "2026-12-13T10:54:36.271907+00:00",
   "window_hours": 72,
   "count": 1000,
   "news": [
+    {
+      "id": 205991,
+      "source_chat_id": -1001263412188,
+      "source_title": "Market News Feed",
+      "telegram_message_id": 1095778,
+      "message_text": "IRAQI NEWS AGENCY: NINEVEH GOVERNOR ORDERS COMPLETION OF THE PLAN TO RETURN DISPLACED PEOPLE AND PROVIDE BASIC SERVICES IN THE AREAS THEY ARE RETURNING TO. ...",
+      "posted_at": "2026-12-13T10:54:34+00:00",
+      "captured_at": "2026-12-13T10:54:35.152675+00:00",
+      "has_media": 0,
+      "forwarded_to_telegram": 1,
+      "destination_chat_id": -1003951421812,
+      "destination_topic_id": 127
+    },
     {
       "id": 205989,
       "source_chat_id": -1001263412188,
@@ -12985,19 +12998,6 @@
       "message_text": "NORTH KOREA: NUCLEAR WEAPONS ARE INVIOLABLE AND IRREVERSIBLE ...",
       "posted_at": "2026-12-10T21:58:44+00:00",
       "captured_at": "2026-12-10T21:58:45.464650+00:00",
-      "has_media": 0,
-      "forwarded_to_telegram": 1,
-      "destination_chat_id": -1003951421812,
-      "destination_topic_id": 127
-    },
-    {
-      "id": 203991,
-      "source_chat_id": -1001263412188,
-      "source_title": "Market News Feed",
-      "telegram_message_id": 1094774,
-      "message_text": "HOUSE INTEL COMMITTEE RANKING DEMOCRAT HIMES: ABILITY TO PROTECT SUPPLY CHAINS, ESPECIALLY IN CHIPS, IS ABOUT AS LEAKY AS IT CAN GET; RETROSPECTIVE VIEW IS ONE OF NEGLIGENCE. ...",
-      "posted_at": "2026-12-10T21:55:15+00:00",
-      "captured_at": "2026-12-10T21:55:17.423148+00:00",
       "has_media": 0,
       "forwarded_to_telegram": 1,
       "destination_chat_id": -1003951421812,
