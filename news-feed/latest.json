@@ -1,8 +1,21 @@
 {
-  "generated_at": "2026-12-19T21:30:13.222371+00:00",
+  "generated_at": "2026-12-19T23:00:06.751963+00:00",
   "window_hours": 72,
   "count": 1000,
   "news": [
+    {
+      "id": 214889,
+      "source_chat_id": -1001263412188,
+      "source_title": "Market News Feed",
+      "telegram_message_id": 1100240,
+      "message_text": "Follow us on X for even faster headlines!\n\nhttps://x.com/MarketNews_Feed",
+      "posted_at": "2026-12-19T23:00:03+00:00",
+      "captured_at": "2026-12-19T23:00:05.998153+00:00",
+      "has_media": 1,
+      "forwarded_to_telegram": 1,
+      "destination_chat_id": -1003951421812,
+      "destination_topic_id": 127
+    },
     {
       "id": 214887,
       "source_chat_id": -1001263412188,
@@ -12985,19 +12998,6 @@
       "message_text": "*TRUMP: WOULD VETO DEMOCRATS HIGHER TAX PROPOSAL ...",
       "posted_at": "2026-12-17T20:07:02+00:00",
       "captured_at": "2026-12-17T20:07:03.852526+00:00",
-      "has_media": 0,
-      "forwarded_to_telegram": 1,
-      "destination_chat_id": -1003951421812,
-      "destination_topic_id": 127
-    },
-    {
-      "id": 212889,
-      "source_chat_id": -1001263412188,
-      "source_title": "Market News Feed",
-      "telegram_message_id": 1099235,
-      "message_text": "TRUMP: WOULD VETO DEMOCRATS HIGHER TAX PROPOSAL. ...",
-      "posted_at": "2026-12-17T20:06:33+00:00",
-      "captured_at": "2026-12-17T20:06:34.250491+00:00",
       "has_media": 0,
       "forwarded_to_telegram": 1,
       "destination_chat_id": -1003951421812,
