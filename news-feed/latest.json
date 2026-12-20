@@ -1,8 +1,21 @@
 {
-  "generated_at": "2026-12-20T04:51:56.871647+00:00",
+  "generated_at": "2026-12-20T06:00:05.659198+00:00",
   "window_hours": 72,
   "count": 1000,
   "news": [
+    {
+      "id": 214961,
+      "source_chat_id": -1001263412188,
+      "source_title": "Market News Feed",
+      "telegram_message_id": 1100276,
+      "message_text": "Follow us on X for even faster headlines!\n\nhttps://x.com/MarketNews_Feed",
+      "posted_at": "2026-12-20T06:00:02+00:00",
+      "captured_at": "2026-12-20T06:00:04.905825+00:00",
+      "has_media": 1,
+      "forwarded_to_telegram": 1,
+      "destination_chat_id": -1003951421812,
+      "destination_topic_id": 127
+    },
     {
       "id": 214959,
       "source_chat_id": -1001263412188,
@@ -12985,19 +12998,6 @@
       "message_text": "MERCOR CEO: WE\u2019RE ENDING SALES TO CHINA THIS MONTH ...",
       "posted_at": "2026-12-17T21:11:04+00:00",
       "captured_at": "2026-12-17T21:11:05.578970+00:00",
-      "has_media": 0,
-      "forwarded_to_telegram": 1,
-      "destination_chat_id": -1003951421812,
-      "destination_topic_id": 127
-    },
-    {
-      "id": 212961,
-      "source_chat_id": -1001263412188,
-      "source_title": "Market News Feed",
-      "telegram_message_id": 1099271,
-      "message_text": "US TREASURY YIELDS RISE AS SAFE-HAVEN DEMAND EASES, WITH THE 10-YEAR YIELD CLIMBING NINE BASIS POINTS TO 4.99%; BRENT CRUDE RISES TO AROUND $89 A BARREL AMID MIDDLE EAST SUPPLY CONCERNS, WHILE THE DOLLAR WEAKENS AND BITCOIN RALLIES. ...",
-      "posted_at": "2026-12-17T21:10:04+00:00",
-      "captured_at": "2026-12-17T21:10:05.495369+00:00",
       "has_media": 0,
       "forwarded_to_telegram": 1,
       "destination_chat_id": -1003951421812,
