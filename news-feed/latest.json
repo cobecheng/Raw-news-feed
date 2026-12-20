@@ -1,8 +1,21 @@
 {
-  "generated_at": "2026-12-19T23:00:06.751963+00:00",
+  "generated_at": "2026-12-20T00:13:14.272035+00:00",
   "window_hours": 72,
   "count": 1000,
   "news": [
+    {
+      "id": 214891,
+      "source_chat_id": -1001263412188,
+      "source_title": "Market News Feed",
+      "telegram_message_id": 1100241,
+      "message_text": "KCNA: NORTH KOREAN LEADER KIM ADDRESSES PLENARY MEETING WITH \u2018IMPORTANT SPEECH\u2019. ...",
+      "posted_at": "2026-12-20T00:13:10+00:00",
+      "captured_at": "2026-12-20T00:13:13.189242+00:00",
+      "has_media": 0,
+      "forwarded_to_telegram": 1,
+      "destination_chat_id": -1003951421812,
+      "destination_topic_id": 127
+    },
     {
       "id": 214889,
       "source_chat_id": -1001263412188,
@@ -12985,19 +12998,6 @@
       "message_text": "US PRESIDENT TRUMP SAYS HE DOESN\u2019T THINK HE WILL HAVE TO ISSUE PARDON FOR LUTNICK\n- \u201cFROM WHAT I'M HEARING, HE DID WELL\u201d ...",
       "posted_at": "2026-12-17T20:10:03+00:00",
       "captured_at": "2026-12-17T20:10:04.594746+00:00",
-      "has_media": 0,
-      "forwarded_to_telegram": 1,
-      "destination_chat_id": -1003951421812,
-      "destination_topic_id": 127
-    },
-    {
-      "id": 212891,
-      "source_chat_id": -1001263412188,
-      "source_title": "Market News Feed",
-      "telegram_message_id": 1099236,
-      "message_text": "*TRUMP: WOULD VETO DEMOCRATS HIGHER TAX PROPOSAL ...",
-      "posted_at": "2026-12-17T20:07:02+00:00",
-      "captured_at": "2026-12-17T20:07:03.852526+00:00",
       "has_media": 0,
       "forwarded_to_telegram": 1,
       "destination_chat_id": -1003951421812,
