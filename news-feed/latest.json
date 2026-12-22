@@ -1,8 +1,47 @@
 {
-  "generated_at": "2026-12-22T03:55:33.495166+00:00",
+  "generated_at": "2026-12-22T04:50:37.219591+00:00",
   "window_hours": 72,
-  "count": 714,
+  "count": 717,
   "news": [
+    {
+      "id": 216055,
+      "source_chat_id": -1001263412188,
+      "source_title": "Market News Feed",
+      "telegram_message_id": 1100827,
+      "message_text": "RUSSIAN MILITARY SAYS IT STRUCK A CARGO SHIP CARRYING MILITARY SUPPLIES IN THE BLACK SEA, RUSSIAN NEWSWIRES REPORT, CITING THE DEFENCE MINISTRY ...",
+      "posted_at": "2026-12-22T04:50:34+00:00",
+      "captured_at": "2026-12-22T04:50:36.457010+00:00",
+      "has_media": 0,
+      "forwarded_to_telegram": 1,
+      "destination_chat_id": -1003951421812,
+      "destination_topic_id": 127
+    },
+    {
+      "id": 216053,
+      "source_chat_id": -1001263412188,
+      "source_title": "Market News Feed",
+      "telegram_message_id": 1100826,
+      "message_text": "JAPAN'S 30-YEAR BOND YIELD CLIMBS 5 BASIS POINTS TO 3.98% ...",
+      "posted_at": "2026-12-22T04:11:47+00:00",
+      "captured_at": "2026-12-22T04:11:49.050564+00:00",
+      "has_media": 0,
+      "forwarded_to_telegram": 1,
+      "destination_chat_id": -1003951421812,
+      "destination_topic_id": 127
+    },
+    {
+      "id": 216051,
+      "source_chat_id": -1001263412188,
+      "source_title": "Market News Feed",
+      "telegram_message_id": 1100825,
+      "message_text": "IMF-WORLD BANK DEBT SUSTAINABILITY ANALYSIS PUTS SENEGAL'S EXTERNAL DEBT RISK IN DISTRESS ...",
+      "posted_at": "2026-12-22T04:06:48+00:00",
+      "captured_at": "2026-12-22T04:06:49.952332+00:00",
+      "has_media": 0,
+      "forwarded_to_telegram": 1,
+      "destination_chat_id": -1003951421812,
+      "destination_topic_id": 127
+    },
     {
       "id": 216049,
       "source_chat_id": -1001263412188,
