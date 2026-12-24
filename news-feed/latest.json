@@ -1,8 +1,21 @@
 {
-  "generated_at": "2026-12-24T02:32:28.539132+00:00",
+  "generated_at": "2026-12-24T03:33:42.244016+00:00",
   "window_hours": 72,
   "count": 1000,
   "news": [
+    {
+      "id": 217589,
+      "source_chat_id": -1001263412188,
+      "source_title": "Market News Feed",
+      "telegram_message_id": 1101598,
+      "message_text": "HONG KONG TELLS BANKS TO STAFF UP FOR HOLIDAY CYBER THREAT \u2013 BBG\n\n ...",
+      "posted_at": "2026-12-24T03:33:40+00:00",
+      "captured_at": "2026-12-24T03:33:41.121613+00:00",
+      "has_media": 0,
+      "forwarded_to_telegram": 1,
+      "destination_chat_id": -1003951421812,
+      "destination_topic_id": 127
+    },
     {
       "id": 217585,
       "source_chat_id": -1001263412188,
@@ -12985,19 +12998,6 @@
       "message_text": "US CHICAGO NATIONAL ACTIVITY INDEX NOVEMBER 2026 REPORT\n ...",
       "posted_at": "2026-12-21T13:34:23+00:00",
       "captured_at": "2026-12-21T13:34:23.747786+00:00",
-      "has_media": 0,
-      "forwarded_to_telegram": 1,
-      "destination_chat_id": -1003951421812,
-      "destination_topic_id": 127
-    },
-    {
-      "id": 215591,
-      "source_chat_id": -1001263412188,
-      "source_title": "Market News Feed",
-      "telegram_message_id": 1100594,
-      "message_text": "AMAZON AND INSTINCT LAUNCH AI SHOPPING EXPERIENCE VIA IMESSAGE AND RCS IN THE US. $AMZN ...",
-      "posted_at": "2026-12-21T13:34:23+00:00",
-      "captured_at": "2026-12-21T13:34:26.809688+00:00",
       "has_media": 0,
       "forwarded_to_telegram": 1,
       "destination_chat_id": -1003951421812,
