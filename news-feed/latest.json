@@ -1,8 +1,34 @@
 {
-  "generated_at": "2026-12-25T06:34:43.390736+00:00",
+  "generated_at": "2026-12-25T07:10:02.073193+00:00",
   "window_hours": 72,
   "count": 1000,
   "news": [
+    {
+      "id": 218191,
+      "source_chat_id": -1001263412188,
+      "source_title": "Market News Feed",
+      "telegram_message_id": 1101901,
+      "message_text": "CHINA'S FOREIGN MINISTRY SAYS NO ONE STANDS TO GAIN FROM TRUMP'S PLANNED SIGNING OF CHIP BILL INTO LAW, NOT EVEN THE US ...",
+      "posted_at": "2026-12-25T07:10:00+00:00",
+      "captured_at": "2026-12-25T07:10:01.290131+00:00",
+      "has_media": 0,
+      "forwarded_to_telegram": 1,
+      "destination_chat_id": -1003951421812,
+      "destination_topic_id": 127
+    },
+    {
+      "id": 218189,
+      "source_chat_id": -1001263412188,
+      "source_title": "Market News Feed",
+      "telegram_message_id": 1101900,
+      "message_text": "RUSSIA SAYS CAR TRAFFIC HAS RESUMED ON THE CRIMEAN BRIDGE THIS MORNING UNDER A TEMPORARY TRAFFIC ARRANGEMENT ...",
+      "posted_at": "2026-12-25T06:36:12+00:00",
+      "captured_at": "2026-12-25T06:36:14.413904+00:00",
+      "has_media": 0,
+      "forwarded_to_telegram": 1,
+      "destination_chat_id": -1003951421812,
+      "destination_topic_id": 127
+    },
     {
       "id": 218187,
       "source_chat_id": -1001263412188,
@@ -12972,32 +12998,6 @@
       "message_text": "ONE-WEEK USD/JPY VOLATILITY FALLS TO 4.08%, ITS LOWEST LEVEL SINCE FEBRUARY 2020 ...",
       "posted_at": "2026-12-22T08:46:10+00:00",
       "captured_at": "2026-12-22T08:46:11.784180+00:00",
-      "has_media": 0,
-      "forwarded_to_telegram": 1,
-      "destination_chat_id": -1003951421812,
-      "destination_topic_id": 127
-    },
-    {
-      "id": 216191,
-      "source_chat_id": -1001263412188,
-      "source_title": "Market News Feed",
-      "telegram_message_id": 1100895,
-      "message_text": "SAUDI-LED COALITION SAYS IT INTERCEPTED A DRONE TARGETING WESTERN SAUDI ARABIA ...",
-      "posted_at": "2026-12-22T08:38:54+00:00",
-      "captured_at": "2026-12-22T08:38:56.052016+00:00",
-      "has_media": 0,
-      "forwarded_to_telegram": 1,
-      "destination_chat_id": -1003951421812,
-      "destination_topic_id": 127
-    },
-    {
-      "id": 216187,
-      "source_chat_id": -1001263412188,
-      "source_title": "Market News Feed",
-      "telegram_message_id": 1100893,
-      "message_text": "POLICY NORMALISATION CAN BE COMPLETED IN A WELL-BALANCED WAY, THEDEEN SAYS ...",
-      "posted_at": "2026-12-22T08:37:40+00:00",
-      "captured_at": "2026-12-22T08:37:43.188432+00:00",
       "has_media": 0,
       "forwarded_to_telegram": 1,
       "destination_chat_id": -1003951421812,
