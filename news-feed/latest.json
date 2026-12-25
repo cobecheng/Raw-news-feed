@@ -1,8 +1,21 @@
 {
-  "generated_at": "2026-12-25T04:57:10.018723+00:00",
+  "generated_at": "2026-12-25T04:59:11.521400+00:00",
   "window_hours": 72,
   "count": 1000,
   "news": [
+    {
+      "id": 218171,
+      "source_chat_id": -1001263412188,
+      "source_title": "Market News Feed",
+      "telegram_message_id": 1101891,
+      "message_text": "BOJ OFFERS TO LEND GOVERNMENT DEBT ON THE SPOT IN AN AFTERNOON OPERATION ...",
+      "posted_at": "2026-12-25T04:59:08+00:00",
+      "captured_at": "2026-12-25T04:59:10.770484+00:00",
+      "has_media": 0,
+      "forwarded_to_telegram": 1,
+      "destination_chat_id": -1003951421812,
+      "destination_topic_id": 127
+    },
     {
       "id": 218169,
       "source_chat_id": -1001263412188,
@@ -12985,19 +12998,6 @@
       "message_text": "IRAQI SECURITY MEDIA CELL: OIL TANKER ATTACKED BY UNKNOWN PROJECTILE IN BASRA PORT - STATE NEWS AGENCY ...",
       "posted_at": "2026-12-22T08:22:38+00:00",
       "captured_at": "2026-12-22T08:22:40.682465+00:00",
-      "has_media": 0,
-      "forwarded_to_telegram": 1,
-      "destination_chat_id": -1003951421812,
-      "destination_topic_id": 127
-    },
-    {
-      "id": 216169,
-      "source_chat_id": -1001263412188,
-      "source_title": "Market News Feed",
-      "telegram_message_id": 1100884,
-      "message_text": "US AMBASSADOR WHITE SAYS SHE BRIEFED TRUMP, RUBIO AND HEGSETH ON BELGIUM'S F-35 JETS ...",
-      "posted_at": "2026-12-22T08:19:24+00:00",
-      "captured_at": "2026-12-22T08:19:26.901470+00:00",
       "has_media": 0,
       "forwarded_to_telegram": 1,
       "destination_chat_id": -1003951421812,
