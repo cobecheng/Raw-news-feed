@@ -1,8 +1,21 @@
 {
-  "generated_at": "2026-12-28T04:03:49.211333+00:00",
+  "generated_at": "2026-12-28T05:01:52.644312+00:00",
   "window_hours": 72,
-  "count": 343,
+  "count": 342,
   "news": [
+    {
+      "id": 218857,
+      "source_chat_id": -1001263412188,
+      "source_title": "Market News Feed",
+      "telegram_message_id": 1102240,
+      "message_text": "RUSSIAN MILITARY STRIKES BRIDGE IN UKRAINE'S KHARKIV REGION, RUSSIAN NEWSWIRES CITE DEFENCE MINISTRY ...",
+      "posted_at": "2026-12-28T05:01:50+00:00",
+      "captured_at": "2026-12-28T05:01:51.931671+00:00",
+      "has_media": 0,
+      "forwarded_to_telegram": 1,
+      "destination_chat_id": -1003951421812,
+      "destination_topic_id": 127
+    },
     {
       "id": 218855,
       "source_chat_id": -1001263412188,
@@ -4431,32 +4444,6 @@
       "message_text": "JAPAN'S NOVEMBER HOUSING STARTS CLIMB 4.9% FROM A YEAR EARLIER, VERSUS A FORECAST OF 0.4% ...",
       "posted_at": "2026-12-25T05:02:38+00:00",
       "captured_at": "2026-12-25T05:02:39.169354+00:00",
-      "has_media": 0,
-      "forwarded_to_telegram": 1,
-      "destination_chat_id": -1003951421812,
-      "destination_topic_id": 127
-    },
-    {
-      "id": 218173,
-      "source_chat_id": -1001263412188,
-      "source_title": "Market News Feed",
-      "telegram_message_id": 1101892,
-      "message_text": "\ud83c\udf84 BITCOIN PRICE ON CHRISTMAS\n\n2010: $0.25 \n2011: $4\n2012: $13\n2013: $682 \n2014: $319 \n2015: $456 \n2016: $896 \n2017: $14,027 \n2018: $3,815 \n2019: $7,275 \n2020: $24,665 \n2021: $50,430 \n2022: $16,831  \n2023: $43,665\n2024: $98,200\n2025: $88,000\n2026: $49,325 ...",
-      "posted_at": "2026-12-25T05:00:25+00:00",
-      "captured_at": "2026-12-25T05:00:25.632694+00:00",
-      "has_media": 0,
-      "forwarded_to_telegram": 1,
-      "destination_chat_id": -1003951421812,
-      "destination_topic_id": 127
-    },
-    {
-      "id": 218171,
-      "source_chat_id": -1001263412188,
-      "source_title": "Market News Feed",
-      "telegram_message_id": 1101891,
-      "message_text": "BOJ OFFERS TO LEND GOVERNMENT DEBT ON THE SPOT IN AN AFTERNOON OPERATION ...",
-      "posted_at": "2026-12-25T04:59:08+00:00",
-      "captured_at": "2026-12-25T04:59:10.770484+00:00",
       "has_media": 0,
       "forwarded_to_telegram": 1,
       "destination_chat_id": -1003951421812,
