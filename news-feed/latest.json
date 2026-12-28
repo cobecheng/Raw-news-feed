@@ -1,8 +1,60 @@
 {
-  "generated_at": "2026-12-28T22:35:28.838814+00:00",
+  "generated_at": "2026-12-28T23:36:02.017590+00:00",
   "window_hours": 72,
-  "count": 616,
+  "count": 619,
   "news": [
+    {
+      "id": 219573,
+      "source_chat_id": -1001263412188,
+      "source_title": "Market News Feed",
+      "telegram_message_id": 1102600,
+      "message_text": "TRUMP AIDE MIKE WALTZ SAYS CUBA'S DRONE PROGRAMME HAS EXPANDED IN RECENT MONTHS DESPITE DIRECT WARNINGS NOT TO DEVELOP ATTACK DRONES. ...",
+      "posted_at": "2026-12-28T23:35:59+00:00",
+      "captured_at": "2026-12-28T23:36:00.948406+00:00",
+      "has_media": 0,
+      "forwarded_to_telegram": 1,
+      "destination_chat_id": -1003951421812,
+      "destination_topic_id": 127
+    },
+    {
+      "id": 219571,
+      "source_chat_id": -1001263412188,
+      "source_title": "Market News Feed",
+      "telegram_message_id": 1102599,
+      "message_text": "U.S. CENTRAL COMMAND: DESTROYED IRANIAN SEA DRONE SUSPECTED OF PLANTING MINES IN STRAIT OF HORMUZ ...",
+      "posted_at": "2026-12-28T23:34:00+00:00",
+      "captured_at": "2026-12-28T23:34:00.631584+00:00",
+      "has_media": 0,
+      "forwarded_to_telegram": 1,
+      "destination_chat_id": -1003951421812,
+      "destination_topic_id": 127
+    },
+    {
+      "id": 219569,
+      "source_chat_id": -1001263412188,
+      "source_title": "Market News Feed",
+      "telegram_message_id": 1102598,
+      "message_text": "YEMEN'S HOUTHI-RUN SABA NEWS AGENCY: AT LEAST 10 KILLED IN SAUDI STRIKE ON YEMEN'S MOCHA, NO IMMEDIATE RIYADH RESPONSE ...",
+      "posted_at": "2026-12-28T23:21:28+00:00",
+      "captured_at": "2026-12-28T23:21:29.531363+00:00",
+      "has_media": 0,
+      "forwarded_to_telegram": 1,
+      "destination_chat_id": -1003951421812,
+      "destination_topic_id": 127
+    },
+    {
+      "id": 219567,
+      "source_chat_id": -1001263412188,
+      "source_title": "Market News Feed",
+      "telegram_message_id": 1102597,
+      "message_text": "Follow us on X for even faster headlines!\n\nhttps://x.com/MarketNews_Feed",
+      "posted_at": "2026-12-28T23:00:02+00:00",
+      "captured_at": "2026-12-28T23:00:03.162485+00:00",
+      "has_media": 1,
+      "forwarded_to_telegram": 1,
+      "destination_chat_id": -1003951421812,
+      "destination_topic_id": 127
+    },
     {
       "id": 219565,
       "source_chat_id": -1001263412188,
@@ -7994,19 +8046,6 @@
       "posted_at": "2026-12-26T03:04:37+00:00",
       "captured_at": "2026-12-26T03:04:38.970139+00:00",
       "has_media": 0,
-      "forwarded_to_telegram": 1,
-      "destination_chat_id": -1003951421812,
-      "destination_topic_id": 127
-    },
-    {
-      "id": 218335,
-      "source_chat_id": -1001263412188,
-      "source_title": "Market News Feed",
-      "telegram_message_id": 1101975,
-      "message_text": "Follow us on X for even faster headlines!\n\nhttps://x.com/MarketNews_Feed",
-      "posted_at": "2026-12-25T23:00:02+00:00",
-      "captured_at": "2026-12-25T23:00:04.778037+00:00",
-      "has_media": 1,
       "forwarded_to_telegram": 1,
       "destination_chat_id": -1003951421812,
       "destination_topic_id": 127
