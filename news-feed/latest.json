@@ -1,8 +1,60 @@
 {
-  "generated_at": "2026-12-29T03:23:38.050352+00:00",
+  "generated_at": "2026-12-29T04:47:40.998824+00:00",
   "window_hours": 72,
-  "count": 667,
+  "count": 671,
   "news": [
+    {
+      "id": 219679,
+      "source_chat_id": -1001263412188,
+      "source_title": "Market News Feed",
+      "telegram_message_id": 1102653,
+      "message_text": "PUTIN SIGNS LAW IMPOSING UP TO FIVE YEARS IN PRISON FOR ILLEGAL CRYPTO MINING ...",
+      "posted_at": "2026-12-29T04:47:39+00:00",
+      "captured_at": "2026-12-29T04:47:40.281324+00:00",
+      "has_media": 0,
+      "forwarded_to_telegram": 1,
+      "destination_chat_id": -1003951421812,
+      "destination_topic_id": 127
+    },
+    {
+      "id": 219677,
+      "source_chat_id": -1001263412188,
+      "source_title": "Market News Feed",
+      "telegram_message_id": 1102652,
+      "message_text": "US STATE DEPARTMENT ADVISES RECONSIDERING TRAVEL TO CUBA, CITING UNREST, CRIME, UNRELIABLE ELECTRIC POWER AND A US BAN ON CITIZEN TRAVEL ...",
+      "posted_at": "2026-12-29T04:22:38+00:00",
+      "captured_at": "2026-12-29T04:22:38.955480+00:00",
+      "has_media": 0,
+      "forwarded_to_telegram": 1,
+      "destination_chat_id": -1003951421812,
+      "destination_topic_id": 127
+    },
+    {
+      "id": 219675,
+      "source_chat_id": -1001263412188,
+      "source_title": "Market News Feed",
+      "telegram_message_id": 1102651,
+      "message_text": "UNITED STATES ADVISES CITIZENS TO RECONSIDER TRAVEL TO CUBA ...",
+      "posted_at": "2026-12-29T04:13:39+00:00",
+      "captured_at": "2026-12-29T04:13:42.135936+00:00",
+      "has_media": 0,
+      "forwarded_to_telegram": 1,
+      "destination_chat_id": -1003951421812,
+      "destination_topic_id": 127
+    },
+    {
+      "id": 219673,
+      "source_chat_id": -1001263412188,
+      "source_title": "Market News Feed",
+      "telegram_message_id": 1102650,
+      "message_text": "JAPAN'S 10-YEAR BOND YIELD CLIMBS 5 BASIS POINTS TO 2.770% ...",
+      "posted_at": "2026-12-29T03:49:22+00:00",
+      "captured_at": "2026-12-29T03:49:24.067507+00:00",
+      "has_media": 0,
+      "forwarded_to_telegram": 1,
+      "destination_chat_id": -1003951421812,
+      "destination_topic_id": 127
+    },
     {
       "id": 219671,
       "source_chat_id": -1001263412188,
