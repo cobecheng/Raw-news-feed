@@ -1,8 +1,60 @@
 {
-  "generated_at": "2026-12-29T04:47:40.998824+00:00",
+  "generated_at": "2026-12-29T06:00:07.283589+00:00",
   "window_hours": 72,
-  "count": 671,
+  "count": 674,
   "news": [
+    {
+      "id": 219687,
+      "source_chat_id": -1001263412188,
+      "source_title": "Market News Feed",
+      "telegram_message_id": 1102657,
+      "message_text": "Follow us on X for even faster headlines!\n\nhttps://x.com/MarketNews_Feed",
+      "posted_at": "2026-12-29T06:00:04+00:00",
+      "captured_at": "2026-12-29T06:00:06.144058+00:00",
+      "has_media": 1,
+      "forwarded_to_telegram": 1,
+      "destination_chat_id": -1003951421812,
+      "destination_topic_id": 127
+    },
+    {
+      "id": 219685,
+      "source_chat_id": -1001263412188,
+      "source_title": "Market News Feed",
+      "telegram_message_id": 1102656,
+      "message_text": "SOUTH KOREAN PROSECUTORS INDICT SEVEN PEOPLE OVER HOMEPLUS CASE BUT DO NOT NAME MBK'S KIM, YONHAP REPORTS ...",
+      "posted_at": "2026-12-29T05:38:56+00:00",
+      "captured_at": "2026-12-29T05:38:58.466717+00:00",
+      "has_media": 0,
+      "forwarded_to_telegram": 1,
+      "destination_chat_id": -1003951421812,
+      "destination_topic_id": 127
+    },
+    {
+      "id": 219683,
+      "source_chat_id": -1001263412188,
+      "source_title": "Market News Feed",
+      "telegram_message_id": 1102655,
+      "message_text": "AUSTRALIA'S S&P/ASX 200 INDEX CLOSES UP 0.6% AT 9,078 ...",
+      "posted_at": "2026-12-29T05:13:41+00:00",
+      "captured_at": "2026-12-29T05:13:42.884338+00:00",
+      "has_media": 0,
+      "forwarded_to_telegram": 1,
+      "destination_chat_id": -1003951421812,
+      "destination_topic_id": 127
+    },
+    {
+      "id": 219681,
+      "source_chat_id": -1001263412188,
+      "source_title": "Market News Feed",
+      "telegram_message_id": 1102654,
+      "message_text": "SOUTH KOREA WANTS A QUICK US AGREEMENT ON FUEL FOR NUCLEAR SUBMARINES, YONHAP REPORTS ...",
+      "posted_at": "2026-12-29T04:55:10+00:00",
+      "captured_at": "2026-12-29T04:55:12.665145+00:00",
+      "has_media": 0,
+      "forwarded_to_telegram": 1,
+      "destination_chat_id": -1003951421812,
+      "destination_topic_id": 127
+    },
     {
       "id": 219679,
       "source_chat_id": -1001263412188,
@@ -8709,19 +8761,6 @@
       "posted_at": "2026-12-26T06:02:04+00:00",
       "captured_at": "2026-12-26T06:02:06.022952+00:00",
       "has_media": 0,
-      "forwarded_to_telegram": 1,
-      "destination_chat_id": -1003951421812,
-      "destination_topic_id": 127
-    },
-    {
-      "id": 218339,
-      "source_chat_id": -1001263412188,
-      "source_title": "Market News Feed",
-      "telegram_message_id": 1101977,
-      "message_text": "Follow us on X for even faster headlines!\n\nhttps://x.com/MarketNews_Feed",
-      "posted_at": "2026-12-26T06:00:03+00:00",
-      "captured_at": "2026-12-26T06:00:06.522589+00:00",
-      "has_media": 1,
       "forwarded_to_telegram": 1,
       "destination_chat_id": -1003951421812,
       "destination_topic_id": 127
