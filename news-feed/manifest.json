@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-30T14:22:00.497698+00:00",
+  "generated_at": "2026-12-30T15:24:33.815428+00:00",
   "db_path": "/Users/eve/Library/Application Support/telegram-autoforwarder-service/app/state/news.db",
   "window_hours": 72,
-  "news_count": 822,
+  "news_count": 837,
   "sources_count": 1,
   "files": [
     "latest.json",
